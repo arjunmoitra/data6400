@@ -103,7 +103,4 @@ Python · Hugging Face Transformers · PyTorch · scikit-learn · pandas · Goog
 
 ---
 
-## Paper
-
-Full report available in this repository. Submitted as part of DATA*6400 at the University of Guelph.
 
