@@ -2,7 +2,6 @@
 
 **Robustness analysis of zero-shot LLM classifiers for deceptive review detection — examining how prompt wording and review length affect prediction stability.**
 
-*Collaborative research project. Authors: Jose Barral Morcillo, Victoria Gonzalez, Ooreoluwa Ayoola, Arjun Moitra — University of Guelph.*
 
 ---
 
@@ -108,4 +107,3 @@ Python · Hugging Face Transformers · PyTorch · scikit-learn · pandas · Goog
 
 Full report available in this repository. Submitted as part of DATA*6400 at the University of Guelph.
 
----
